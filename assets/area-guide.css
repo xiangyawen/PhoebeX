@@ -28,4 +28,20 @@
 .answer{border-radius:14px}
 .cta{border-radius:16px}
 .button{border-radius:10px}
+.cta.enquiry{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:0 10px 28px -22px rgba(16,43,80,.45)}
+.cta.enquiry h2{color:var(--navy)}
+.cta.enquiry p{color:var(--ink)}
+.cta.enquiry a{color:var(--navy)}
+.cta.enquiry .enquiry-note,.cta.enquiry .enquiry-alt{font-size:14px;color:var(--muted);margin-bottom:18px}
+.cta.enquiry .form-success{display:none;background:#e9f8ef;border:1px solid #b7e6c8;color:#176b39;border-radius:12px;padding:14px 16px;margin:0 0 18px;font-weight:500}
+.cta.enquiry .form-success.show{display:block}
+.cta.enquiry .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cta.enquiry .field{margin-bottom:16px}
+.cta.enquiry label{display:block;font-weight:600;font-size:.9rem;color:var(--navy);margin-bottom:6px}
+.cta.enquiry input,.cta.enquiry textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;color:var(--ink);background:#fcfdff}
+.cta.enquiry input:focus,.cta.enquiry textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(16,43,80,.12)}
+.cta.enquiry textarea{resize:vertical;min-height:120px}
+.cta.enquiry button.button{border:0;cursor:pointer;font:inherit;font-weight:700;width:100%;justify-content:center}
+.cta.enquiry button.button:disabled{opacity:.7;cursor:wait}
+@media(max-width:520px){.cta.enquiry .form-row{grid-template-columns:1fr}}
 details{border-radius:10px}
